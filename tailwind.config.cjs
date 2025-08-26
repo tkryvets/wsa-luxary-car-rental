@@ -11,6 +11,7 @@ module.exports = {
         lightGray: "#d2d2d2",
         gray: "#a6a6a6",
         darkGray: "#404040",
+        pink: "#fc236f",
       },
     },
   },

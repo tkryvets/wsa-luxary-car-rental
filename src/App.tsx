@@ -1,4 +1,4 @@
-import PagesContainer from "./features/PagesContainer.tsx";
+import PagesContainer from "./features/PagesContainer";
 
 function App() {
   return (
